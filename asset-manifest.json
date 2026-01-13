@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/miposh-group/static/css/main.4872f4b3.css",
+    "main.js": "/miposh-group/static/js/main.9691298d.js",
+    "static/js/453.6cf309f5.chunk.js": "/miposh-group/static/js/453.6cf309f5.chunk.js",
+    "index.html": "/miposh-group/index.html",
+    "main.4872f4b3.css.map": "/miposh-group/static/css/main.4872f4b3.css.map",
+    "main.9691298d.js.map": "/miposh-group/static/js/main.9691298d.js.map",
+    "453.6cf309f5.chunk.js.map": "/miposh-group/static/js/453.6cf309f5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4872f4b3.css",
+    "static/js/main.9691298d.js"
+  ]
+}

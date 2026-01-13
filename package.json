@@ -2,7 +2,7 @@
   "name": "miposh-group",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://alvin988-ctrl.github.io/Miposh",
+  "homepage": "https://alvin988-ctrl.github.io/miposh-group",
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",

@@ -1,6 +1,7 @@
 // components/Stats.js
 import React, { useState, useEffect } from 'react';
 import { Users, Globe, TrendingUp, Award } from 'lucide-react';
+import "../styles/stats.css";
 
 const Stats = () => {
   const stats = [

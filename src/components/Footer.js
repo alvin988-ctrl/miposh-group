@@ -1,6 +1,7 @@
 // components/Footer.js
 import React from 'react';
 import { Mail, Phone, MapPin, Facebook, Twitter, Instagram, Linkedin } from 'lucide-react';
+import "../styles/footer.css";
 
 const Footer = () => {
   const quickLinks = [

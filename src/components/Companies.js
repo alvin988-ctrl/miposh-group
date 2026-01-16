@@ -1,5 +1,6 @@
 // components/Companies.js
 import React, { useEffect, useRef, useState } from 'react';
+import "../styles/companies.css";
 import { 
   ExternalLink, ArrowRight, Zap, TrendingUp, Users, 
   Globe, Shield, Sparkles, ChevronRight, Play, Pause,

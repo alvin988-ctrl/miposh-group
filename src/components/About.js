@@ -1,5 +1,6 @@
 // components/About.js
 import React, { useEffect, useRef } from 'react';
+import '../styles/about.css';
 import { 
   Target, Users, Globe, Shield, Zap, TrendingUp, 
   Award, Heart, Lightbulb, Rocket, Sparkles, ArrowRight,

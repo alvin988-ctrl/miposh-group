@@ -1,6 +1,7 @@
 // components/Hero.js
 import React, { useEffect, useRef } from 'react';
 import { ChevronRight, ArrowRight, Sparkles, TrendingUp, Globe, Zap } from 'lucide-react';
+import '../styles/hero.css';
 
 const Hero = () => {
   const canvasRef = useRef(null);
